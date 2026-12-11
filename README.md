@@ -1,6 +1,6 @@
 # Payment Fraud Detection
 
-![tests](https://github.com/YOUR-GITHUB-USERNAME/payment-fraud-detection/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/RoseWei-Guiling/payment-fraud-detection/actions/workflows/tests.yml/badge.svg)
 
 Can a model beat hand-written fraud rules without blocking more genuine customers? This project compares a rules engine, a logistic scorecard and gradient boosting on about 590,000 real card transactions ([IEEE-CIS](https://www.kaggle.com/c/ieee-fraud-detection)). It chooses the cut-off in money, tests on a month the models never saw, and documents the model for model risk review.
 
@@ -25,7 +25,7 @@ LightGBM uses an amount-aware rule: block when P(fraud) × amount > (1 − P(fra
 
 ![Net benefit by share of payments blocked](reports/cost_curve.png)
 
-**Honest caveats:**
+**Caveats:**
 
 - About 60% of test-month fraud is repeat fraud on known customers, so quote the new-customer Gini (0.71) next to the overall one.
 - A first fraud on a clean account (likely account takeover) is the weak spot.

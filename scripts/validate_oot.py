@@ -1,5 +1,5 @@
 """
-Step 7: the honest test, on the out-of-time (OOT) month that nothing has touched so far.
+Step 7: the final test, on the out-of-time (OOT) month that nothing has touched so far.
 
 The cut-offs chosen on the validation month in Step 6 (reports/cutoffs.json) are applied
 UNCHANGED. Nothing is re-tuned on this month.

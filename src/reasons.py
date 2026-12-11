@@ -6,7 +6,7 @@ not "V188 = 4". Two sources of reasons:
 
   1. LightGBM: the features that pushed this payment's score up most (SHAP values).
      Some are masked Vesta columns (C, D, M, V, id_), so those can only be described by
-     their family, e.g. "a Vesta count field (C1)". That's an honest limit of this dataset.
+     their family, e.g. "a Vesta count field (C1)". This is a limit of the dataset.
   2. Scorecard: the features where this payment lost the most points compared with the
      best possible bin. Every scorecard feature has a plain meaning, so these reasons are
      always readable. This is how credit scorecards produce reason codes.
