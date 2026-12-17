@@ -188,7 +188,7 @@ def target_encode(df, cols, y, train_mask, smoothing=100, n_splits=5):
             encoded.iloc[apply_rows] = category.iloc[apply_rows].map(rates).fillna(overall_rate).to_numpy()
 
         rates = smoothed_fraud_rates(category.iloc[train_rows], y.iloc[train_rows], overall_rate, smoothing)
-        encoded.iloc[later_rows] = category.iloc[later_rows].map(rates).fillna(overall_rate).to_numpy()
+        encoded.iloc[later_rows] = category.iloc[later_rows].map(rates).fillna(overall_rate).to_numpy(dtype="float64")
         out[f"{col}_te"] = encoded.astype("float32")
     return pd.DataFrame(out, index=df.index)
 
