@@ -8,11 +8,15 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
-      - name: Install minimal dependencies
-        run: pip install numpy pandas pyarrow tabulate pytest duckdb scikit-learn lightgbm fastapi httpx pyyaml
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            constraints-ci.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt -c constraints-ci.txt
       - name: Run tests on fake data
-        run: pytest -q
+        run: pytest -q -rs
